@@ -1,61 +1,40 @@
 # 💰 SpendWise — Bijak Berbelanja, Cepat Menabung
-
-> Aplikasi pencatat keuangan pribadi berbasis web dengan AI Advisor (Claude AI), dirancang khusus untuk pengguna Indonesia.
-
-![SpendWise Banner](assets/banner.png)
-
----
+Aplikasi pencatat keuangan pribadi berbasis web dengan AI Advisor, dirancang khusus untuk tugas **Koding & Kecerdasan Buatan SMK Kelas XI**.
 
 ## ✨ Fitur Utama
-
-| Fitur | Deskripsi | Status |
-|-------|-----------|--------|
-| 📊 Dashboard | Statistik real-time, grafik mingguan, pie chart | ✅ |
-| 💸 Catat Transaksi | Input cepat pengeluaran & pemasukan | ✅ |
-| 🎯 Budget Planning | Atur batas per kategori, alert otomatis | ✅ |
-| 📈 Laporan | Analisis periode, export data | ✅ |
-| 🤖 AI Advisor | Claude AI untuk analisis & saran personal | ✅ |
-| 📱 Responsive | Mobile, tablet, desktop | ✅ |
-
----
-
-## 📁 Struktur Proyek
-
-Lihat [STRUCTURE.md](STRUCTURE.md) untuk detail lengkap.
-
----
+- 📊 Dashboard real-time (Saldo, Pemasukan, Pengeluaran)
+- 💸 Catat Transaksi (Pemasukan & Pengeluaran) dengan kategori
+- 📈 Laporan & Analisis Kategori
+- 🤖 AI Advisor (Context-aware, offline, tanya-jawab interaktif)
+- 🌓 Dark/Light Mode
+- 💾 Data tersimpan aman di browser (LocalStorage)
+- 📱 Responsive & PWA-ready
 
 ## 🛠️ Tech Stack
+- HTML5, CSS3, Vanilla JavaScript (ES6+)
+- Chart.js (Visualisasi data)
+- LocalStorage (Penyimpanan data klien)
+- AI Engine (Rule-based + context analysis, no API key required)
 
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript (ES6+)
-- **Charts:** Chart.js v4
-- **AI:** Pocket Base
-- **Storage:** LocalStorage
-- **Icons:** SVG inline
-- **Fonts:** Sora + Space Mono (Google Fonts)
+## 🚀 Cara Menjalankan (Lokal)
+1. Pastikan semua file (`index.html`, `style.css`, `app.js`, `ai.js`, `manifest.json`, `README.md`, `LICENSE`) berada dalam satu folder.
+2. Buka `index.html` langsung di browser (Chrome/Edge/Firefox).
+3. Daftar akun baru, isi saldo awal & budget harian, lalu mulai catat transaksi!
 
----
+## 🌐 Cara Deploy (Gratis & Cepat)
+1. Zip seluruh folder proyek.
+2. Buka [app.netlify.com/drop](https://app.netlify.com/drop)
+3. Drag & drop file zip → dapatkan link HTTPS dalam 10 detik.
+4. Bagikan link ke guru/teman.
 
-## 📊 Kategori Pengeluaran
-
-🍜 Makanan · 🚗 Transport · 🛍️ Belanja · 🎮 Hiburan · 💊 Kesehatan · 📱 Tagihan · 📚 Pendidikan · 📦 Lainnya
-
----
-
-## 🗺️ Roadmap
-
-- [x] v1.0 — Fitur dasar + AI Advisor
-- [ ] v2.0 — Scan struk (OCR), koneksi e-wallet
-- [ ] v3.0 — Komunitas, rekomendasi investasi
-
----
+## 📝 Catatan Pengembangan
+- Tidak memerlukan server, database, atau instalasi Node.js.
+- AI berjalan sepenuhnya di sisi klien (browser), sehingga cepat, privat, dan 100% gratis.
+- Cocok untuk presentasi tugas sekolah tanpa risiko error koneksi/server.
 
 ## 👨‍💻 Dibuat Oleh
-
-Dibuat dengan ❤️ oleh siswa SMK Indonesia untuk membantu masyarakat lebih bijak mengelola uang.
-
----
+[Nama Kamu] — Siswa SMK [Nama Sekolah]  
+Mata Pelajaran: Koding & Kecerdasan Buatan
 
 ## 📄 Lisensi
-
-MIT License — SpendWise
+MIT License — Bebas digunakan, dimodifikasi, dan dipresentasikan untuk keperluan edukasi.
